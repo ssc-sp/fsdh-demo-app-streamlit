@@ -6,7 +6,6 @@ primaryColor = "navy"
 gatherUsageStats = false
 
 [server]
-baseUrlPath = "/app/DW1/"
 enableStaticServing = true
 enableCORS=false
 enableXsrfProtection=false
