@@ -14,7 +14,7 @@ TRANSLATIONS = {
         "stephans_quintet": "Stephan's Quintet",
         "hubble": "Hubble",
         "webb": "Webb",
-        "error_sas_token": "Invalid SAS_TOKEN format. Please ensure it is in the format 'https://<storage_account>.blob.core.windows.net/<container>?<sas_token>'.",
+        "error_storage_config": "Azure Blob Storage is not configured. Set AZURE_STORAGE_ACCOUNT_URL and AZURE_STORAGE_CONTAINER_NAME.",
         "error_image_load": "This image failed to load. Verify the file exists in the Azure Blob Storage",
         "language": "Français",
     },
@@ -29,7 +29,7 @@ TRANSLATIONS = {
         "stephans_quintet": "Quintette de Stephan",
         "hubble": "Hubble",
         "webb": "Webb",
-        "error_sas_token": "Format SAS_TOKEN invalide. Veuillez vous assurer qu'il est au format 'https://<storage_account>.blob.core.windows.net/<container>?<sas_token>'.",
+        "error_storage_config": "Le stockage Blob Azure n'est pas configuré. Définissez AZURE_STORAGE_ACCOUNT_URL et AZURE_STORAGE_CONTAINER_NAME.",
         "error_image_load": "Cette image n'a pas pu être chargée. Vérifiez que le fichier existe dans le Azure Blob Storage",
         "language": "English",
     }

@@ -1,5 +1,7 @@
 streamlit 
 streamlit-image-comparison
+azure-identity
+azure-storage-blob
 opencv-python-headless
 scikit-image 
 imagecodecs
